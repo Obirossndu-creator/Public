@@ -106,6 +106,169 @@ const zentroaVisualCards = makeCards([
 
 const projects = [
 {
+  "title": "Scan-to-BIM & Real-Time Building Visualisation",
+  "category": "BIM + Structural",
+  "type": "Reality Capture & Digital Building Workflow",
+  "tools": [
+    "CloudCompare",
+    "Archicad",
+    "Unreal Engine",
+    "Cesium",
+    "Dalux"
+  ],
+  "summary": "Point-cloud-based building reconstruction and real-time visualisation, from site data review and Archicad reference modelling to Unreal Engine presentation with geospatial context. Related Dalux workshop views demonstrate drawing and model review.",
+  "highlights": [
+    "Reviewed UAV and registered SLAM point-cloud datasets",
+    "Used point-cloud geometry as a reference for building reconstruction in Archicad",
+    "Presented the reconstructed building in Unreal Engine with Cesium context",
+    "Explored an on-screen environmental data display and Dalux model-review workflows"
+  ],
+  "accent": "from-slate-900 to-teal-800",
+  "visualCards": [
+    {
+      "title": "Site Point-Cloud Review",
+      "subtitle": "Review of UAV and registered SLAM point-cloud datasets in CloudCompare.",
+      "tag": "CloudCompare",
+      "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+      "image": "/portfolio_assets/scan-bim-point-cloud.jpg"
+    },
+    {
+      "title": "Point-Cloud Reference in Archicad",
+      "subtitle": "Existing building geometry used as a spatial reference for BIM reconstruction.",
+      "tag": "Archicad",
+      "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+      "image": "/portfolio_assets/scan-bim-archicad-reference.jpg"
+    },
+    {
+      "title": "Reconstructed Building in Unreal Engine",
+      "subtitle": "Building geometry and surrounding site elements prepared for real-time inspection.",
+      "tag": "Unreal Engine",
+      "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+      "image": "/portfolio_assets/scan-bim-model-transfer.jpg"
+    },
+    {
+      "title": "Geospatial Site Context",
+      "subtitle": "Cesium terrain and aerial imagery provide geographic context for visualisation.",
+      "tag": "Cesium",
+      "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+      "image": "/portfolio_assets/scan-bim-site-context.jpg"
+    },
+    {
+      "title": "Exterior Visualisation",
+      "subtitle": "Real-time exterior view showing roof form, building envelope and access path.",
+      "tag": "Real-Time Visualisation",
+      "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+      "image": "/portfolio_assets/scan-bim-exterior.jpg"
+    },
+    {
+      "title": "Interior Model Inspection",
+      "subtitle": "Interior view showing roof members, openings and the relationship to the external gallery.",
+      "tag": "Real-Time Visualisation",
+      "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+      "image": "/portfolio_assets/scan-bim-interior.jpg"
+    },
+    {
+      "title": "Environmental Data Display Prototype",
+      "subtitle": "Building visualisation with an on-screen temperature readout.",
+      "tag": "Unreal Engine",
+      "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+      "image": "/portfolio_assets/scan-bim-temperature.jpg"
+    },
+    {
+      "title": "Related BIM Workshop: Model Review",
+      "subtitle": "Dalux section-box review of a workshop test building with architectural, structural and service elements.",
+      "tag": "Dalux",
+      "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+      "image": "/portfolio_assets/scan-bim-dalux-section.jpg"
+    },
+    {
+      "title": "Related BIM Workshop: Drawing and Model Navigation",
+      "subtitle": "Linked plan and 3D views support spatial navigation and multidisciplinary model inspection in Dalux.",
+      "tag": "Dalux",
+      "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+      "image": "/portfolio_assets/scan-bim-dalux-navigation.jpg"
+    }
+  ],
+  "translations": {
+    "de": {
+      "title": "Scan-to-BIM & Echtzeit-Gebäudevisualisierung",
+      "type": "Bestandserfassung & digitaler Gebäudeworkflow",
+      "summary": "Punktwolkenbasierte Gebäuderekonstruktion und Echtzeitvisualisierung: von der Prüfung der Standortdaten und Referenzmodellierung in Archicad bis zur Darstellung in Unreal Engine mit geografischem Kontext. Ergänzende Dalux-Workshopansichten zeigen die Plan- und Modellprüfung.",
+      "highlights": [
+        "UAV- und registrierte SLAM-Punktwolken geprüft",
+        "Punktwolkengeometrie als Referenz für die Gebäuderekonstruktion in Archicad genutzt",
+        "Rekonstruiertes Gebäude in Unreal Engine mit Cesium-Kontext dargestellt",
+        "Umweltdatenanzeige und Modellprüfungsworkflows in Dalux erprobt"
+      ],
+      "visualCards": [
+        {
+          "title": "Punktwolkenprüfung des Standorts",
+          "subtitle": "Prüfung von UAV- und registrierten SLAM-Punktwolken in CloudCompare.",
+          "tag": "CloudCompare",
+          "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+          "image": "/portfolio_assets/scan-bim-point-cloud.jpg"
+        },
+        {
+          "title": "Punktwolkenreferenz in Archicad",
+          "subtitle": "Bestandsgeometrie als räumliche Grundlage für die BIM-Rekonstruktion.",
+          "tag": "Archicad",
+          "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+          "image": "/portfolio_assets/scan-bim-archicad-reference.jpg"
+        },
+        {
+          "title": "Rekonstruiertes Gebäude in Unreal Engine",
+          "subtitle": "Gebäudegeometrie und Standortelemente für die Echtzeitbetrachtung aufbereitet.",
+          "tag": "Unreal Engine",
+          "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+          "image": "/portfolio_assets/scan-bim-model-transfer.jpg"
+        },
+        {
+          "title": "Geografischer Standortkontext",
+          "subtitle": "Cesium-Gelände und Luftbilder liefern den geografischen Kontext für die Visualisierung.",
+          "tag": "Cesium",
+          "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+          "image": "/portfolio_assets/scan-bim-site-context.jpg"
+        },
+        {
+          "title": "Außenvisualisierung",
+          "subtitle": "Echtzeit-Außenansicht mit Dachform, Gebäudehülle und Zugangsweg.",
+          "tag": "Real-Time Visualisation",
+          "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+          "image": "/portfolio_assets/scan-bim-exterior.jpg"
+        },
+        {
+          "title": "Innenraumprüfung",
+          "subtitle": "Innenansicht mit Dachtraggliedern, Öffnungen und Bezug zum äußeren Laubengang.",
+          "tag": "Real-Time Visualisation",
+          "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+          "image": "/portfolio_assets/scan-bim-interior.jpg"
+        },
+        {
+          "title": "Prototyp einer Umweltdatenanzeige",
+          "subtitle": "Gebäudevisualisierung mit eingeblendeter Temperaturanzeige.",
+          "tag": "Unreal Engine",
+          "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+          "image": "/portfolio_assets/scan-bim-temperature.jpg"
+        },
+        {
+          "title": "Ergänzender BIM-Workshop: Modellprüfung",
+          "subtitle": "Schnittbox-Prüfung eines Workshop-Testgebäudes mit Architektur-, Tragwerks- und Gebäudetechnikelementen in Dalux.",
+          "tag": "Dalux",
+          "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+          "image": "/portfolio_assets/scan-bim-dalux-section.jpg"
+        },
+        {
+          "title": "Ergänzender BIM-Workshop: Plan- und Modellnavigation",
+          "subtitle": "Verknüpfte Plan- und 3D-Ansichten unterstützen die räumliche Navigation und fachübergreifende Modellprüfung in Dalux.",
+          "tag": "Dalux",
+          "gradient": "from-slate-200 via-cyan-600 to-slate-950",
+          "image": "/portfolio_assets/scan-bim-dalux-navigation.jpg"
+        }
+      ]
+    }
+  }
+},
+{
   "title": "Parametric Bridge Deck Modelling",
   "category": "BIM + Structural",
   "type": "Dynamo Structural Geometry",
